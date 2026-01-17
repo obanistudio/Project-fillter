@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Filter 2026</title>
+    <link rel="stylesheet" href="styile.css">
+</head>
+<body>
+    <div class="filter-wrapper">
+        <h2>Product Catalog 2026</h2>
+        
+        <div class="controls">
+            <!-- Added Search Box -->
+            <div class="input-group">
+                <label for="search">Search Products</label>
+                <input type="text" id="search" placeholder="Type to search..." oninput="applyFilters()">
+            </div>
+
+            <div class="input-group">
+                <label for="category">Category</label>
+                <select id="category" onchange="applyFilters()">
+                    <option value="all">All Categories</option>
+                    <option value="beauty">Beauty</option>
+                    <option value="fragrances">Fragrances</option>
+                    <option value="furniture">Furniture</option>
+                    <option value="groceries">Groceries</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="price">Max Price ($)</label>
+                <input type="number" id="price" placeholder="e.g. 500" oninput="applyFilters()">
+            </div>
+
+            <button id="filterBtn">Apply Filters</button>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- This container will hold the product cards -->
+    <div id="products"></div>
+
+    <script src="logic.js"></script>
+</body>
+</html>
+
+
