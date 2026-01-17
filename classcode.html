@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="icon.jpg" type="image/x-icon">
+    <style>
+        .container{
+            display: grid;
+            gap: 10px;
+            grid-template-areas:
+            "item1 item2 item3" 
+            "item4 item5 item6" 
+            "item7 item8 item9" 
+            ;
+        }
+        .item{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px;
+            height: 100px;
+        }
+
+        .item1{
+            grid-area: item1;
+            background-color: red;
+        }
+        .item2{
+            grid-area: item2;
+            background-color: blue;
+        }
+        .item3{
+            grid-area: item3;
+             background-color: green;
+        }
+        .item4{
+            grid-area: item4;
+             background-color: orange;
+        }
+        .item5{
+            grid-area: item5;
+             background-color: purple;
+        }
+        .item6{
+            grid-area: item6;
+             background-color: violet;
+        }
+        .item7{
+            grid-area: item7;
+             background-color: rgba(0, 0, 0, 0.294);
+        }
+        .item8{
+            grid-area: item8;
+             background-color: indigo;
+        }
+        .item9{
+            grid-area: item9;
+             background-color: palevioletred;
+        }
+
+@media (max-width: 768px) {
+        .container{
+            display: grid;
+            gap: 10px;
+            grid-template-areas:
+            "item1 item2" 
+            "item3 item4" 
+            "item5 item6" 
+            "item7 item8" 
+            "item9 item9" 
+            ;
+        }
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item1">1</div>
+        <div class="item item2">2</div>
+        <div class="item item3">3</div>
+        <div class="item item4">4</div>
+        <div class="item item5">5</div>
+        <div class="item item6">6</div>
+        <div class="item item7">7</div>
+        <div class="item item8">8</div>
+        <div class="item item9">9</div>
+    </div>
+</body>
+</html>
